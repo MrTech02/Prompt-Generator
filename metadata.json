@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Maker",
+  "description": "A modern AI prompt generation tool that creates detailed Stable Diffusion prompts from images using Vision-Language models.",
+  "requestFramePermissions": []
+}
